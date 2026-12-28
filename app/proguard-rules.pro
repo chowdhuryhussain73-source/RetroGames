@@ -1,0 +1,1 @@
+-keep class com.retrogames.ps1.ui.MainActivity { *; }

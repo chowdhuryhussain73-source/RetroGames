@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_charcoal">#0E0F14</color>
+    <color name="bg_surface">#171923</color>
+    <color name="bg_surface_focused">#202334</color>
+    <color name="accent_purple">#7C6CF6</color>
+    <color name="accent_blue">#4F8EF7</color>
+    <color name="border_subtle">#272B3D</color>
+    <color name="text_primary">#F1F3F9</color>
+    <color name="text_secondary">#9BA3BA</color>
+    <color name="text_muted">#68708A</color>
+</resources>
